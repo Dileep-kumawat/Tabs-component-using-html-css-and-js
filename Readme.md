@@ -19,7 +19,7 @@ Smooth animations, glass-morphism design, and a fully responsive layout.
 
 ## 🔗 Live Demo
 
-👉 **Live Site:** []()
+👉 **Live Site:** [https://dileep-kumawat.github.io/Tabs-component-using-html-css-and-js/](https://dileep-kumawat.github.io/Tabs-component-using-html-css-and-js/)
 
 ---
 
@@ -68,7 +68,7 @@ Simple and clean structure with three tab sections:
 1. Download or clone the repository:
 
    ```bash
-   git clone 
+   git clone https://github.com/Dileep-kumawat/Tabs-component-using-html-css-and-js.git
    ```
 2. Open `index.html` in your browser.
 3. You're done! ✨
